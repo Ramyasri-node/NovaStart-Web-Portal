@@ -1,0 +1,27 @@
+/* Custom Styles for NovaStart */
+
+body {
+  scroll-behavior: smooth;
+}
+
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+              url('../images/hero-bg.jpg') center/cover no-repeat;
+  height: 100vh;
+}
+
+.navbar {
+  transition: background-color 0.3s ease;
+}
+
+.navbar.scrolled {
+  background-color: #000 !important;
+}
+
+.card i {
+  color: #0d6efd;
+}
+
+footer a:hover {
+  color: #0d6efd;
+}
